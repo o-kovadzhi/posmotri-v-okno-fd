@@ -96,6 +96,7 @@ ol {
 .content__list-container {
   display: flex;
   flex-direction: column;
+  position: relative;
   gap: 30px;
   height: 298px;
   overflow: auto;
@@ -151,6 +152,8 @@ ol {
 .content__card-link {
   color: #ffffff;
   text-decoration: none;
+  display: block;
+  cursor: pointer;
 }
 
 .content__video-card-title {
@@ -293,11 +296,6 @@ ol {
   outline-offset: 1.5px;
 }
 
-.content__card-link {
-  display: block;
-  cursor: pointer;
-}
-
 .content__card-link:active {
   background-color: #545050;
 }
@@ -317,14 +315,6 @@ ol {
 
 .content__card-link_current {
   background-color: #545050;
-}
-
-.result__video-container {
-  position: relative;
-}
-
-.content__list-container {
-  position: relative;
 }
 
 /* Кастомный скроллбар */
