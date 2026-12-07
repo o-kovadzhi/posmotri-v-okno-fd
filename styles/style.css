@@ -94,9 +94,9 @@ ol {
 }
 
 .content__list-container {
+  position: relative;
   display: flex;
   flex-direction: column;
-  position: relative;
   gap: 30px;
   height: 298px;
   overflow: auto;
@@ -134,9 +134,9 @@ ol {
 .search-form__fieldset-title {
   margin-bottom: 7px;
   font-family: "Fira Sans Condensed", sans-serif;
+  font-weight: 400;
   font-size: 18px;
   font-style: normal;
-  font-weight: 400;
 }
 
 .title {
@@ -151,9 +151,9 @@ ol {
 }
 
 .content__card-link {
+  display: block;
   color: #ffffff;
   text-decoration: none;
-  display: block;
   cursor: pointer;
 }
 
